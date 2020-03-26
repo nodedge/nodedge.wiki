@@ -15,7 +15,7 @@ Types of Contributions
 Report Bugs
 ~~~~~~~~~~~
 
-Report bugs at https://github.com/nodedge/nodedge/issues.
+Report bugs in `Nodedge issues page <https://github.com/nodedge/nodedge/issues>`_.
 
 If you are reporting a bug, please include:
 
@@ -39,13 +39,13 @@ Write Documentation
 ~~~~~~~~~~~~~~~~~~~
 
 Nodedge could always use more documentation, whether as part of the
-official nodedge docs, in docstrings, or even on the web in blog posts,
+official Nodedge docs, in docstrings, or even on the web in blog posts,
 articles, and such.
 
 Submit Feedback
 ~~~~~~~~~~~~~~~
 
-The best way to send feedback is to file an issue at https://github.com/nodedge/nodedge/issues.
+The best way to send feedback is to file an issue at `Nodedge issues page <https://github.com/nodedge/nodedge/issues>`_.
 
 If you are proposing a feature:
 
@@ -86,7 +86,7 @@ Ready to contribute? Here's how to set up `nodedge` for local development.
 
    To get flake8 and tox, just pip install them into your virtualenv.
 
-6. Commit your changes and push your branch to GitHub::
+6. Commit your changes and push your branch to GitHub, following the `Commit guidelines <https://github.com/nodedge/nodedge/wiki/Commit-message-guidelines>`_::
 
     $ git add .
     $ git commit -m "Your detailed description of your changes."
@@ -104,7 +104,7 @@ Before you submit a pull request, check that it meets these guidelines:
    your new functionality into a function with a docstring, and add the
    feature to the list in README.rst.
 3. The pull request should work for Python 3.6. Check
-   https://travis-ci.org/github/nodedge/nodedge/pull_requests
+   `Nodedge Travis pull requests build results page <https://travis-ci.org/github/nodedge/nodedge/pull_requests>`_
    and make sure that the tests pass for all supported Python versions.
 
 Tips
@@ -120,8 +120,7 @@ Deploying
 
 A reminder for the maintainers on how to deploy.
 Make sure all your changes are committed (including an entry in HISTORY.rst).
-Nodedge uses semantic versioning: https://semver.org/
-Then run::
+Nodedge uses `Semantic versioning <https://semver.org/>`_::
 
 $ bump2version patch # possible: major / minor / patch
 $ git push
