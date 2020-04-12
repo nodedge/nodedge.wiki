@@ -26,3 +26,5 @@ To launch an example of Nodedge in Pycharm:
 To debug an example of Nodedge in Pycharm:
 * Open the example script in Pycharm, then right-click in the text editor and select "Debug 'main'"
 * Alternatively, when the file is open in Pycharm, hit [shift+F9] if the configuration is already set on your file.
+
+Black is used to automaformat the project. If you get tired of Travis saying you forgot to format a file, consider using [this setup](https://black.readthedocs.io/en/stable/editor_integration.html#pycharm-intellij-idea) for Pycharm:
