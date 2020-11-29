@@ -131,9 +131,14 @@ Travis will then deploy to PyPI if tests pass.
 Deploying on PIP
 ----------------
 
-First, make sure your dist folder is clean.
+First, make sure your dist folder is clean::
+
 $ rm -rf dist/*
-Then build the new version (make sure you already bumped 2 new version ;) ).
+
+Then build the new version (make sure you already bumped 2 new version ;) )::
+
 $ python setup.py sdist bdist_wheel
-Finally you can upload to pypi. You will be asked the ID/password of Nodedge on pypi.
+
+Finally you can upload to pypi. You will be asked the ID/password of Nodedge on pypi::
+
 $ twine upload dist/*
