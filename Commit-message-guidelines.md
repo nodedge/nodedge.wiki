@@ -42,6 +42,14 @@ Tips
 ----
 * If it seems difficult to summarize what your commit does, it may be because it includes several logical changes or bug fixes, and are better split up into several commits using `git add -p`.
 
+Examples
+--------
+```
+[WIP](JIRA_112) Node: Add title property. 
+Scene: Remove unused variables in getItems method.
+```
+
+
 References
 ----------
 * "On commit messages": https://who-t.blogspot.com/2009/12/on-commit-messages.html
