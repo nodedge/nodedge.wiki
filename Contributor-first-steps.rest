@@ -130,6 +130,7 @@ Travis will then deploy to PyPI if tests pass.
 
 Deploying on PIP
 ----------------
+.. note:: This section is not relevant anymore since this `action <https://github.com/nodedge/nodedge/blob/main/.github/workflows/publish.yml>`_ does the deployment automatically. 
 
 First, make sure your dist folder is clean::
 
@@ -142,3 +143,9 @@ $ python setup.py sdist bdist_wheel
 Finally you can upload to pypi. You will be asked the ID/password of Nodedge on pypi::
 
 $ twine upload dist/*
+
+Building executables
+--------------------
+
+You can just use the `deploy script`::
+$ python deploy.py
