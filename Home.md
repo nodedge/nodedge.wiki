@@ -1,6 +1,9 @@
 # Welcome to the Nodedge wiki!
 
 In this wiki, you can find guidelines to contribute to the Nodedge project.
+* [Contributor first steps](https://github.com/nodedge/nodedge/wiki/Contributor-first-steps)
+* [Commit message guidelines](https://github.com/nodedge/nodedge/wiki/Commit-message-guidelines)
+* [Pycharm setup](https://github.com/nodedge/nodedge/wiki/Pycharm-setup)
 
 **If you want to learn more about Nodedge, please visit  [Nodedge website](https://www.nodedge.io).**
 
