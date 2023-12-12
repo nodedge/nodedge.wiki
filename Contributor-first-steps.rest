@@ -149,4 +149,4 @@ Building executables
 
 You can just use the `deploy script`::
 
-$ python deploy.py
+python deploy.py
